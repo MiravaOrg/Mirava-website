@@ -1229,7 +1229,8 @@ const contributors = [
   "alialmasi",
   "alitavaliee",
   "ohmydevops",
-  "amirabbas-gh"
+  "amirabbas-gh",
+  "panahifarah"
 ];
 
 const contributorsContainer = document.getElementById("contributors");
